@@ -1,0 +1,6 @@
+{
+  "name": "Fuel Nozzle Dissected",
+  "description": "Interactive semi-realistic 3D Failure-Chain engineering explainer dissecting how a modern fuel nozzle works, synced to voiceover narration and dynamic camera choreography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

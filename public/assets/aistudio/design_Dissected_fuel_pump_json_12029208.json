@@ -1,0 +1,3042 @@
+{
+  "transcript": "If you take a curved pipe and stick it in your gas tank, you've got a fuel nozzle, but gas floods your shoes nonstop. So you press a spring loaded disc against a rubber seal opened by a trigger. That's the main poppet. The catch, 40 PSI shoves that disc shut from behind, fighting your hand. So you nest a baby valve inside the disc to bleed pressure first, like cracking a stuck jar lid. That's the secondary poppet. Still, squeezing 10 gallons a minute cramps your hand fast, So you bolt a notched clip inside the guard to catch the trigger at preset speeds. That's the hold open latch. However, latch it and gas floods past the full tank. To stop this, he pinched the pipe to pull vacuum suction, then run a straw thin air tube to a pinhole near the tip. That's the venturi sensing port. Still, suction alone won't trip the handle. So you tie a rubber sheet to a pin, locking three steel balls under the trigger pivot. Plug the pinhole, vacuum yanks the sheet, the balls drop inward, and the spring slams shut. Zero overspills. That's the shutoff diaphragm. Even worse, drop or tilt the spout up and fuel sprays everywhere. To prevent this, a loose steel ball rides a track inside that air tube. Tilt up, and it plugs the seat like a marble in a straw. That's the attitude shutoff. Now toxic fumes still blast straight into your face. So you add a rubber boot and a hose inside a hose, sending fuel in while pulling fumes underground. That's vapor recovery, though newer cars trap most fumes on board. The catch? Flowing fuel charges the metal spout with static, and one spark ignites those fumes. So a wire or conductive rubber bonds the nozzle straight to the grounded pump, draining charge away. That's static bonding. Still, a distracted driver floors it with the hose plugged in. To stop a torn out pump, a snap apart coupling breaks free around 300 pounds, slamming both ends shut like a giant magnetic charger. That's the dry breakaway coupling. And with that, it seems unstoppable until someone latches a dead pump before paying. Hit start, and gas blasts unattended out of the nozzle. So a pressure fed diaphragm blocks the valve unless live pump pressure pushes in, snapping shut if power dies, required for US latch clips. That's the no pressure interlock. If a pump keeps clicking off early on an empty tank, don't shove it deeper. Pull back half an inch so splashes stop plugging that air hole.",
+  "duration": 0,
+  "words": [
+    {
+      "word": "if",
+      "start": 0.0,
+      "end": 0.16,
+      "confidence": 0.9658203,
+      "punctuated_word": "If"
+    },
+    {
+      "word": "you",
+      "start": 0.16,
+      "end": 0.32,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "take",
+      "start": 0.32,
+      "end": 0.48,
+      "confidence": 1.0,
+      "punctuated_word": "take"
+    },
+    {
+      "word": "a",
+      "start": 0.48,
+      "end": 0.56,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "curved",
+      "start": 0.56,
+      "end": 0.96,
+      "confidence": 0.99902344,
+      "punctuated_word": "curved"
+    },
+    {
+      "word": "pipe",
+      "start": 0.96,
+      "end": 1.1999999,
+      "confidence": 1.0,
+      "punctuated_word": "pipe"
+    },
+    {
+      "word": "and",
+      "start": 1.1999999,
+      "end": 1.4399999,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "stick",
+      "start": 1.4399999,
+      "end": 1.5999999,
+      "confidence": 1.0,
+      "punctuated_word": "stick"
+    },
+    {
+      "word": "it",
+      "start": 1.5999999,
+      "end": 1.76,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "in",
+      "start": 1.76,
+      "end": 1.8399999,
+      "confidence": 1.0,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "your",
+      "start": 1.8399999,
+      "end": 2.0,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "gas",
+      "start": 2.0,
+      "end": 2.24,
+      "confidence": 1.0,
+      "punctuated_word": "gas"
+    },
+    {
+      "word": "tank",
+      "start": 2.24,
+      "end": 2.6399999,
+      "confidence": 1.0,
+      "punctuated_word": "tank,"
+    },
+    {
+      "word": "you've",
+      "start": 2.6399999,
+      "end": 2.96,
+      "confidence": 1.0,
+      "punctuated_word": "you've"
+    },
+    {
+      "word": "got",
+      "start": 2.96,
+      "end": 3.04,
+      "confidence": 1.0,
+      "punctuated_word": "got"
+    },
+    {
+      "word": "a",
+      "start": 3.04,
+      "end": 3.1999998,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "fuel",
+      "start": 3.1999998,
+      "end": 3.4399998,
+      "confidence": 1.0,
+      "punctuated_word": "fuel"
+    },
+    {
+      "word": "nozzle",
+      "start": 3.4399998,
+      "end": 4.0,
+      "confidence": 0.9161784,
+      "punctuated_word": "nozzle,"
+    },
+    {
+      "word": "but",
+      "start": 4.0,
+      "end": 4.16,
+      "confidence": 0.99902344,
+      "punctuated_word": "but"
+    },
+    {
+      "word": "gas",
+      "start": 4.16,
+      "end": 4.48,
+      "confidence": 1.0,
+      "punctuated_word": "gas"
+    },
+    {
+      "word": "floods",
+      "start": 4.48,
+      "end": 4.88,
+      "confidence": 0.9995117,
+      "punctuated_word": "floods"
+    },
+    {
+      "word": "your",
+      "start": 4.88,
+      "end": 5.04,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "shoes",
+      "start": 5.04,
+      "end": 5.2799997,
+      "confidence": 1.0,
+      "punctuated_word": "shoes"
+    },
+    {
+      "word": "nonstop",
+      "start": 5.2799997,
+      "end": 6.16,
+      "confidence": 0.99609375,
+      "punctuated_word": "nonstop."
+    },
+    {
+      "word": "so",
+      "start": 6.16,
+      "end": 6.3999996,
+      "confidence": 1.0,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "you",
+      "start": 6.3999996,
+      "end": 6.64,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "press",
+      "start": 6.64,
+      "end": 6.8799996,
+      "confidence": 1.0,
+      "punctuated_word": "press"
+    },
+    {
+      "word": "a",
+      "start": 6.8799996,
+      "end": 7.04,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "spring",
+      "start": 7.04,
+      "end": 7.2,
+      "confidence": 1.0,
+      "punctuated_word": "spring"
+    },
+    {
+      "word": "loaded",
+      "start": 7.2,
+      "end": 7.52,
+      "confidence": 0.99902344,
+      "punctuated_word": "loaded"
+    },
+    {
+      "word": "disc",
+      "start": 7.52,
+      "end": 7.8399997,
+      "confidence": 0.9604492,
+      "punctuated_word": "disc"
+    },
+    {
+      "word": "against",
+      "start": 7.8399997,
+      "end": 8.08,
+      "confidence": 1.0,
+      "punctuated_word": "against"
+    },
+    {
+      "word": "a",
+      "start": 8.08,
+      "end": 8.32,
+      "confidence": 0.99902344,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "rubber",
+      "start": 8.32,
+      "end": 8.639999,
+      "confidence": 1.0,
+      "punctuated_word": "rubber"
+    },
+    {
+      "word": "seal",
+      "start": 8.639999,
+      "end": 8.96,
+      "confidence": 1.0,
+      "punctuated_word": "seal"
+    },
+    {
+      "word": "opened",
+      "start": 8.96,
+      "end": 9.36,
+      "confidence": 0.8442383,
+      "punctuated_word": "opened"
+    },
+    {
+      "word": "by",
+      "start": 9.36,
+      "end": 9.5199995,
+      "confidence": 1.0,
+      "punctuated_word": "by"
+    },
+    {
+      "word": "a",
+      "start": 9.5199995,
+      "end": 9.679999,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "trigger",
+      "start": 9.679999,
+      "end": 10.24,
+      "confidence": 0.99609375,
+      "punctuated_word": "trigger."
+    },
+    {
+      "word": "that's",
+      "start": 10.32,
+      "end": 10.559999,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 10.559999,
+      "end": 10.719999,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "main",
+      "start": 10.719999,
+      "end": 11.04,
+      "confidence": 1.0,
+      "punctuated_word": "main"
+    },
+    {
+      "word": "poppet",
+      "start": 11.04,
+      "end": 11.759999,
+      "confidence": 0.96899414,
+      "punctuated_word": "poppet."
+    },
+    {
+      "word": "the",
+      "start": 12.16,
+      "end": 12.4,
+      "confidence": 1.0,
+      "punctuated_word": "The"
+    },
+    {
+      "word": "catch",
+      "start": 12.4,
+      "end": 12.719999,
+      "confidence": 0.939209,
+      "punctuated_word": "catch,"
+    },
+    {
+      "word": "40",
+      "start": 12.915,
+      "end": 13.3949995,
+      "confidence": 1.0,
+      "punctuated_word": "40"
+    },
+    {
+      "word": "psi",
+      "start": 13.3949995,
+      "end": 13.955,
+      "confidence": 0.9387207,
+      "punctuated_word": "PSI"
+    },
+    {
+      "word": "shoves",
+      "start": 13.955,
+      "end": 14.355,
+      "confidence": 0.9975586,
+      "punctuated_word": "shoves"
+    },
+    {
+      "word": "that",
+      "start": 14.355,
+      "end": 14.514999,
+      "confidence": 1.0,
+      "punctuated_word": "that"
+    },
+    {
+      "word": "disc",
+      "start": 14.514999,
+      "end": 14.835,
+      "confidence": 0.96972656,
+      "punctuated_word": "disc"
+    },
+    {
+      "word": "shut",
+      "start": 14.835,
+      "end": 15.155,
+      "confidence": 0.9980469,
+      "punctuated_word": "shut"
+    },
+    {
+      "word": "from",
+      "start": 15.155,
+      "end": 15.395,
+      "confidence": 1.0,
+      "punctuated_word": "from"
+    },
+    {
+      "word": "behind",
+      "start": 15.395,
+      "end": 15.955,
+      "confidence": 0.97094727,
+      "punctuated_word": "behind,"
+    },
+    {
+      "word": "fighting",
+      "start": 15.955,
+      "end": 16.195,
+      "confidence": 1.0,
+      "punctuated_word": "fighting"
+    },
+    {
+      "word": "your",
+      "start": 16.195,
+      "end": 16.355,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "hand",
+      "start": 16.355,
+      "end": 16.914999,
+      "confidence": 0.9785156,
+      "punctuated_word": "hand."
+    },
+    {
+      "word": "so",
+      "start": 17.075,
+      "end": 17.235,
+      "confidence": 1.0,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "you",
+      "start": 17.235,
+      "end": 17.395,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "nest",
+      "start": 17.395,
+      "end": 17.715,
+      "confidence": 0.99902344,
+      "punctuated_word": "nest"
+    },
+    {
+      "word": "a",
+      "start": 17.715,
+      "end": 17.875,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "baby",
+      "start": 17.875,
+      "end": 18.115,
+      "confidence": 1.0,
+      "punctuated_word": "baby"
+    },
+    {
+      "word": "valve",
+      "start": 18.115,
+      "end": 18.515,
+      "confidence": 1.0,
+      "punctuated_word": "valve"
+    },
+    {
+      "word": "inside",
+      "start": 18.515,
+      "end": 18.994999,
+      "confidence": 1.0,
+      "punctuated_word": "inside"
+    },
+    {
+      "word": "the",
+      "start": 18.994999,
+      "end": 19.154999,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "disc",
+      "start": 19.154999,
+      "end": 19.395,
+      "confidence": 0.9980469,
+      "punctuated_word": "disc"
+    },
+    {
+      "word": "to",
+      "start": 19.395,
+      "end": 19.635,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "bleed",
+      "start": 19.635,
+      "end": 19.875,
+      "confidence": 1.0,
+      "punctuated_word": "bleed"
+    },
+    {
+      "word": "pressure",
+      "start": 19.875,
+      "end": 20.275,
+      "confidence": 1.0,
+      "punctuated_word": "pressure"
+    },
+    {
+      "word": "first",
+      "start": 20.275,
+      "end": 20.835,
+      "confidence": 0.9880371,
+      "punctuated_word": "first,"
+    },
+    {
+      "word": "like",
+      "start": 20.835,
+      "end": 20.994999,
+      "confidence": 1.0,
+      "punctuated_word": "like"
+    },
+    {
+      "word": "cracking",
+      "start": 20.994999,
+      "end": 21.474998,
+      "confidence": 0.99902344,
+      "punctuated_word": "cracking"
+    },
+    {
+      "word": "a",
+      "start": 21.474998,
+      "end": 21.635,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "stuck",
+      "start": 21.635,
+      "end": 21.795,
+      "confidence": 0.99902344,
+      "punctuated_word": "stuck"
+    },
+    {
+      "word": "jar",
+      "start": 21.795,
+      "end": 22.035,
+      "confidence": 0.98828125,
+      "punctuated_word": "jar"
+    },
+    {
+      "word": "lid",
+      "start": 22.035,
+      "end": 22.595,
+      "confidence": 1.0,
+      "punctuated_word": "lid."
+    },
+    {
+      "word": "that's",
+      "start": 22.675,
+      "end": 22.915,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 22.915,
+      "end": 23.075,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "secondary",
+      "start": 23.075,
+      "end": 23.555,
+      "confidence": 1.0,
+      "punctuated_word": "secondary"
+    },
+    {
+      "word": "poppet",
+      "start": 23.555,
+      "end": 24.195,
+      "confidence": 0.998291,
+      "punctuated_word": "poppet."
+    },
+    {
+      "word": "still",
+      "start": 24.595,
+      "end": 25.154999,
+      "confidence": 0.9904785,
+      "punctuated_word": "Still,"
+    },
+    {
+      "word": "squeezing",
+      "start": 25.154999,
+      "end": 25.555,
+      "confidence": 1.0,
+      "punctuated_word": "squeezing"
+    },
+    {
+      "word": "10",
+      "start": 25.555,
+      "end": 25.955,
+      "confidence": 1.0,
+      "punctuated_word": "10"
+    },
+    {
+      "word": "gallons",
+      "start": 25.955,
+      "end": 26.275,
+      "confidence": 1.0,
+      "punctuated_word": "gallons"
+    },
+    {
+      "word": "a",
+      "start": 26.275,
+      "end": 26.515,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "minute",
+      "start": 26.515,
+      "end": 26.675,
+      "confidence": 1.0,
+      "punctuated_word": "minute"
+    },
+    {
+      "word": "cramps",
+      "start": 26.675,
+      "end": 27.075,
+      "confidence": 0.9975586,
+      "punctuated_word": "cramps"
+    },
+    {
+      "word": "your",
+      "start": 27.075,
+      "end": 27.235,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "hand",
+      "start": 27.235,
+      "end": 27.474998,
+      "confidence": 1.0,
+      "punctuated_word": "hand"
+    },
+    {
+      "word": "fast",
+      "start": 27.474998,
+      "end": 27.715,
+      "confidence": 0.7536621,
+      "punctuated_word": "fast,"
+    },
+    {
+      "word": "so",
+      "start": 27.99,
+      "end": 28.31,
+      "confidence": 0.9980469,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "you",
+      "start": 28.31,
+      "end": 28.47,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "bolt",
+      "start": 28.47,
+      "end": 28.71,
+      "confidence": 1.0,
+      "punctuated_word": "bolt"
+    },
+    {
+      "word": "a",
+      "start": 28.71,
+      "end": 28.869999,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "notched",
+      "start": 28.869999,
+      "end": 29.27,
+      "confidence": 0.9838867,
+      "punctuated_word": "notched"
+    },
+    {
+      "word": "clip",
+      "start": 29.27,
+      "end": 29.51,
+      "confidence": 1.0,
+      "punctuated_word": "clip"
+    },
+    {
+      "word": "inside",
+      "start": 29.51,
+      "end": 29.91,
+      "confidence": 1.0,
+      "punctuated_word": "inside"
+    },
+    {
+      "word": "the",
+      "start": 29.91,
+      "end": 29.99,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "guard",
+      "start": 29.99,
+      "end": 30.31,
+      "confidence": 1.0,
+      "punctuated_word": "guard"
+    },
+    {
+      "word": "to",
+      "start": 30.31,
+      "end": 30.55,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "catch",
+      "start": 30.55,
+      "end": 30.789999,
+      "confidence": 1.0,
+      "punctuated_word": "catch"
+    },
+    {
+      "word": "the",
+      "start": 30.789999,
+      "end": 30.95,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "trigger",
+      "start": 30.95,
+      "end": 31.189999,
+      "confidence": 1.0,
+      "punctuated_word": "trigger"
+    },
+    {
+      "word": "at",
+      "start": 31.189999,
+      "end": 31.35,
+      "confidence": 1.0,
+      "punctuated_word": "at"
+    },
+    {
+      "word": "preset",
+      "start": 31.35,
+      "end": 31.75,
+      "confidence": 1.0,
+      "punctuated_word": "preset"
+    },
+    {
+      "word": "speeds",
+      "start": 31.75,
+      "end": 32.39,
+      "confidence": 0.9995117,
+      "punctuated_word": "speeds."
+    },
+    {
+      "word": "that's",
+      "start": 32.47,
+      "end": 32.79,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 32.79,
+      "end": 32.95,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "hold",
+      "start": 32.95,
+      "end": 33.19,
+      "confidence": 0.99902344,
+      "punctuated_word": "hold"
+    },
+    {
+      "word": "open",
+      "start": 33.19,
+      "end": 33.43,
+      "confidence": 1.0,
+      "punctuated_word": "open"
+    },
+    {
+      "word": "latch",
+      "start": 33.43,
+      "end": 34.07,
+      "confidence": 0.9995117,
+      "punctuated_word": "latch."
+    },
+    {
+      "word": "however",
+      "start": 34.71,
+      "end": 35.27,
+      "confidence": 1.0,
+      "punctuated_word": "However,"
+    },
+    {
+      "word": "latch",
+      "start": 35.27,
+      "end": 35.59,
+      "confidence": 1.0,
+      "punctuated_word": "latch"
+    },
+    {
+      "word": "it",
+      "start": 35.59,
+      "end": 35.75,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "and",
+      "start": 35.75,
+      "end": 35.989998,
+      "confidence": 0.65625,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "gas",
+      "start": 35.989998,
+      "end": 36.23,
+      "confidence": 1.0,
+      "punctuated_word": "gas"
+    },
+    {
+      "word": "floods",
+      "start": 36.23,
+      "end": 36.71,
+      "confidence": 0.9995117,
+      "punctuated_word": "floods"
+    },
+    {
+      "word": "past",
+      "start": 36.71,
+      "end": 36.87,
+      "confidence": 0.99609375,
+      "punctuated_word": "past"
+    },
+    {
+      "word": "the",
+      "start": 36.87,
+      "end": 37.03,
+      "confidence": 0.640625,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "full",
+      "start": 37.03,
+      "end": 37.19,
+      "confidence": 1.0,
+      "punctuated_word": "full"
+    },
+    {
+      "word": "tank",
+      "start": 37.19,
+      "end": 37.75,
+      "confidence": 1.0,
+      "punctuated_word": "tank."
+    },
+    {
+      "word": "to",
+      "start": 37.83,
+      "end": 37.989998,
+      "confidence": 1.0,
+      "punctuated_word": "To"
+    },
+    {
+      "word": "stop",
+      "start": 37.989998,
+      "end": 38.23,
+      "confidence": 1.0,
+      "punctuated_word": "stop"
+    },
+    {
+      "word": "this",
+      "start": 38.23,
+      "end": 38.55,
+      "confidence": 1.0,
+      "punctuated_word": "this,"
+    },
+    {
+      "word": "he",
+      "start": 38.55,
+      "end": 38.629997,
+      "confidence": 0.99121094,
+      "punctuated_word": "he"
+    },
+    {
+      "word": "pinched",
+      "start": 38.629997,
+      "end": 39.03,
+      "confidence": 0.9675293,
+      "punctuated_word": "pinched"
+    },
+    {
+      "word": "the",
+      "start": 39.03,
+      "end": 39.11,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "pipe",
+      "start": 39.11,
+      "end": 39.35,
+      "confidence": 1.0,
+      "punctuated_word": "pipe"
+    },
+    {
+      "word": "to",
+      "start": 39.35,
+      "end": 39.51,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "pull",
+      "start": 39.51,
+      "end": 39.67,
+      "confidence": 1.0,
+      "punctuated_word": "pull"
+    },
+    {
+      "word": "vacuum",
+      "start": 39.67,
+      "end": 40.15,
+      "confidence": 1.0,
+      "punctuated_word": "vacuum"
+    },
+    {
+      "word": "suction",
+      "start": 40.15,
+      "end": 40.79,
+      "confidence": 0.9794922,
+      "punctuated_word": "suction,"
+    },
+    {
+      "word": "then",
+      "start": 40.79,
+      "end": 40.95,
+      "confidence": 1.0,
+      "punctuated_word": "then"
+    },
+    {
+      "word": "run",
+      "start": 40.95,
+      "end": 41.19,
+      "confidence": 0.99902344,
+      "punctuated_word": "run"
+    },
+    {
+      "word": "a",
+      "start": 41.19,
+      "end": 41.35,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "straw",
+      "start": 41.35,
+      "end": 41.67,
+      "confidence": 1.0,
+      "punctuated_word": "straw"
+    },
+    {
+      "word": "thin",
+      "start": 41.67,
+      "end": 41.91,
+      "confidence": 0.9980469,
+      "punctuated_word": "thin"
+    },
+    {
+      "word": "air",
+      "start": 41.91,
+      "end": 42.15,
+      "confidence": 1.0,
+      "punctuated_word": "air"
+    },
+    {
+      "word": "tube",
+      "start": 42.15,
+      "end": 42.39,
+      "confidence": 1.0,
+      "punctuated_word": "tube"
+    },
+    {
+      "word": "to",
+      "start": 42.39,
+      "end": 42.629997,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "a",
+      "start": 42.629997,
+      "end": 42.71,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "pinhole",
+      "start": 42.71,
+      "end": 43.11,
+      "confidence": 0.99853516,
+      "punctuated_word": "pinhole"
+    },
+    {
+      "word": "near",
+      "start": 43.11,
+      "end": 43.35,
+      "confidence": 1.0,
+      "punctuated_word": "near"
+    },
+    {
+      "word": "the",
+      "start": 43.35,
+      "end": 43.51,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "tip",
+      "start": 43.51,
+      "end": 43.67,
+      "confidence": 1.0,
+      "punctuated_word": "tip."
+    },
+    {
+      "word": "that's",
+      "start": 43.935,
+      "end": 44.335003,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 44.335003,
+      "end": 44.495003,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "venturi",
+      "start": 44.495003,
+      "end": 44.975002,
+      "confidence": 0.80249023,
+      "punctuated_word": "venturi"
+    },
+    {
+      "word": "sensing",
+      "start": 44.975002,
+      "end": 45.375,
+      "confidence": 0.99902344,
+      "punctuated_word": "sensing"
+    },
+    {
+      "word": "port",
+      "start": 45.375,
+      "end": 45.935,
+      "confidence": 0.9995117,
+      "punctuated_word": "port."
+    },
+    {
+      "word": "still",
+      "start": 46.495003,
+      "end": 46.975002,
+      "confidence": 0.9980469,
+      "punctuated_word": "Still,"
+    },
+    {
+      "word": "suction",
+      "start": 46.975002,
+      "end": 47.215,
+      "confidence": 1.0,
+      "punctuated_word": "suction"
+    },
+    {
+      "word": "alone",
+      "start": 47.215,
+      "end": 47.615,
+      "confidence": 1.0,
+      "punctuated_word": "alone"
+    },
+    {
+      "word": "won't",
+      "start": 47.615,
+      "end": 47.855,
+      "confidence": 1.0,
+      "punctuated_word": "won't"
+    },
+    {
+      "word": "trip",
+      "start": 47.855,
+      "end": 48.015,
+      "confidence": 0.99902344,
+      "punctuated_word": "trip"
+    },
+    {
+      "word": "the",
+      "start": 48.015,
+      "end": 48.175003,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "handle",
+      "start": 48.175003,
+      "end": 48.575,
+      "confidence": 0.93603516,
+      "punctuated_word": "handle."
+    },
+    {
+      "word": "so",
+      "start": 48.575,
+      "end": 48.735,
+      "confidence": 1.0,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "you",
+      "start": 48.735,
+      "end": 48.895,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "tie",
+      "start": 48.895,
+      "end": 49.135002,
+      "confidence": 1.0,
+      "punctuated_word": "tie"
+    },
+    {
+      "word": "a",
+      "start": 49.135002,
+      "end": 49.215,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "rubber",
+      "start": 49.215,
+      "end": 49.455,
+      "confidence": 1.0,
+      "punctuated_word": "rubber"
+    },
+    {
+      "word": "sheet",
+      "start": 49.455,
+      "end": 49.695,
+      "confidence": 0.9980469,
+      "punctuated_word": "sheet"
+    },
+    {
+      "word": "to",
+      "start": 49.695,
+      "end": 49.855003,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "a",
+      "start": 49.855003,
+      "end": 50.015,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "pin",
+      "start": 50.015,
+      "end": 50.575,
+      "confidence": 0.9970703,
+      "punctuated_word": "pin,"
+    },
+    {
+      "word": "locking",
+      "start": 50.575,
+      "end": 50.895,
+      "confidence": 1.0,
+      "punctuated_word": "locking"
+    },
+    {
+      "word": "three",
+      "start": 50.895,
+      "end": 51.135002,
+      "confidence": 1.0,
+      "punctuated_word": "three"
+    },
+    {
+      "word": "steel",
+      "start": 51.135002,
+      "end": 51.455,
+      "confidence": 1.0,
+      "punctuated_word": "steel"
+    },
+    {
+      "word": "balls",
+      "start": 51.455,
+      "end": 51.695,
+      "confidence": 1.0,
+      "punctuated_word": "balls"
+    },
+    {
+      "word": "under",
+      "start": 51.695,
+      "end": 52.015,
+      "confidence": 1.0,
+      "punctuated_word": "under"
+    },
+    {
+      "word": "the",
+      "start": 52.015,
+      "end": 52.175003,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "trigger",
+      "start": 52.175003,
+      "end": 52.415,
+      "confidence": 1.0,
+      "punctuated_word": "trigger"
+    },
+    {
+      "word": "pivot",
+      "start": 52.415,
+      "end": 53.055,
+      "confidence": 0.9926758,
+      "punctuated_word": "pivot."
+    },
+    {
+      "word": "plug",
+      "start": 53.055,
+      "end": 53.295002,
+      "confidence": 0.99902344,
+      "punctuated_word": "Plug"
+    },
+    {
+      "word": "the",
+      "start": 53.295002,
+      "end": 53.455,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "pinhole",
+      "start": 53.455,
+      "end": 54.095,
+      "confidence": 0.9448242,
+      "punctuated_word": "pinhole,"
+    },
+    {
+      "word": "vacuum",
+      "start": 54.095,
+      "end": 54.415,
+      "confidence": 1.0,
+      "punctuated_word": "vacuum"
+    },
+    {
+      "word": "yanks",
+      "start": 54.415,
+      "end": 54.815002,
+      "confidence": 0.9996745,
+      "punctuated_word": "yanks"
+    },
+    {
+      "word": "the",
+      "start": 54.815002,
+      "end": 54.975002,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "sheet",
+      "start": 54.975002,
+      "end": 55.375,
+      "confidence": 0.97924805,
+      "punctuated_word": "sheet,"
+    },
+    {
+      "word": "the",
+      "start": 55.375,
+      "end": 55.535,
+      "confidence": 0.99902344,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "balls",
+      "start": 55.535,
+      "end": 55.775,
+      "confidence": 1.0,
+      "punctuated_word": "balls"
+    },
+    {
+      "word": "drop",
+      "start": 55.775,
+      "end": 56.015,
+      "confidence": 1.0,
+      "punctuated_word": "drop"
+    },
+    {
+      "word": "inward",
+      "start": 56.015,
+      "end": 56.495003,
+      "confidence": 0.99609375,
+      "punctuated_word": "inward,"
+    },
+    {
+      "word": "and",
+      "start": 56.495003,
+      "end": 56.655,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "the",
+      "start": 56.655,
+      "end": 56.735,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "spring",
+      "start": 56.735,
+      "end": 57.055,
+      "confidence": 1.0,
+      "punctuated_word": "spring"
+    },
+    {
+      "word": "slams",
+      "start": 57.055,
+      "end": 57.455,
+      "confidence": 0.9980469,
+      "punctuated_word": "slams"
+    },
+    {
+      "word": "shut",
+      "start": 57.455,
+      "end": 57.695,
+      "confidence": 1.0,
+      "punctuated_word": "shut."
+    },
+    {
+      "word": "zero",
+      "start": 58.31,
+      "end": 58.710003,
+      "confidence": 0.99609375,
+      "punctuated_word": "Zero"
+    },
+    {
+      "word": "overspills",
+      "start": 58.710003,
+      "end": 59.59,
+      "confidence": 0.9199219,
+      "punctuated_word": "overspills."
+    },
+    {
+      "word": "that's",
+      "start": 59.59,
+      "end": 59.91,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 59.91,
+      "end": 59.99,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "shutoff",
+      "start": 59.99,
+      "end": 60.390003,
+      "confidence": 0.80981445,
+      "punctuated_word": "shutoff"
+    },
+    {
+      "word": "diaphragm",
+      "start": 60.390003,
+      "end": 61.27,
+      "confidence": 1.0,
+      "punctuated_word": "diaphragm."
+    },
+    {
+      "word": "even",
+      "start": 61.83,
+      "end": 62.15,
+      "confidence": 1.0,
+      "punctuated_word": "Even"
+    },
+    {
+      "word": "worse",
+      "start": 62.15,
+      "end": 62.63,
+      "confidence": 1.0,
+      "punctuated_word": "worse,"
+    },
+    {
+      "word": "drop",
+      "start": 62.63,
+      "end": 62.870003,
+      "confidence": 1.0,
+      "punctuated_word": "drop"
+    },
+    {
+      "word": "or",
+      "start": 62.870003,
+      "end": 63.030003,
+      "confidence": 1.0,
+      "punctuated_word": "or"
+    },
+    {
+      "word": "tilt",
+      "start": 63.030003,
+      "end": 63.27,
+      "confidence": 1.0,
+      "punctuated_word": "tilt"
+    },
+    {
+      "word": "the",
+      "start": 63.27,
+      "end": 63.43,
+      "confidence": 0.99902344,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "spout",
+      "start": 63.43,
+      "end": 63.670002,
+      "confidence": 1.0,
+      "punctuated_word": "spout"
+    },
+    {
+      "word": "up",
+      "start": 63.670002,
+      "end": 63.99,
+      "confidence": 1.0,
+      "punctuated_word": "up"
+    },
+    {
+      "word": "and",
+      "start": 63.99,
+      "end": 64.23,
+      "confidence": 0.8173828,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "fuel",
+      "start": 64.23,
+      "end": 64.47,
+      "confidence": 1.0,
+      "punctuated_word": "fuel"
+    },
+    {
+      "word": "sprays",
+      "start": 64.47,
+      "end": 64.87,
+      "confidence": 0.9980469,
+      "punctuated_word": "sprays"
+    },
+    {
+      "word": "everywhere",
+      "start": 64.87,
+      "end": 65.590004,
+      "confidence": 1.0,
+      "punctuated_word": "everywhere."
+    },
+    {
+      "word": "to",
+      "start": 65.590004,
+      "end": 65.83,
+      "confidence": 1.0,
+      "punctuated_word": "To"
+    },
+    {
+      "word": "prevent",
+      "start": 65.83,
+      "end": 66.15,
+      "confidence": 1.0,
+      "punctuated_word": "prevent"
+    },
+    {
+      "word": "this",
+      "start": 66.15,
+      "end": 66.47,
+      "confidence": 1.0,
+      "punctuated_word": "this,"
+    },
+    {
+      "word": "a",
+      "start": 66.47,
+      "end": 66.630005,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "loose",
+      "start": 66.630005,
+      "end": 66.87,
+      "confidence": 1.0,
+      "punctuated_word": "loose"
+    },
+    {
+      "word": "steel",
+      "start": 66.87,
+      "end": 67.19,
+      "confidence": 1.0,
+      "punctuated_word": "steel"
+    },
+    {
+      "word": "ball",
+      "start": 67.19,
+      "end": 67.43,
+      "confidence": 0.99902344,
+      "punctuated_word": "ball"
+    },
+    {
+      "word": "rides",
+      "start": 67.43,
+      "end": 67.75,
+      "confidence": 1.0,
+      "punctuated_word": "rides"
+    },
+    {
+      "word": "a",
+      "start": 67.75,
+      "end": 67.91,
+      "confidence": 0.99121094,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "track",
+      "start": 67.91,
+      "end": 68.15,
+      "confidence": 0.99902344,
+      "punctuated_word": "track"
+    },
+    {
+      "word": "inside",
+      "start": 68.15,
+      "end": 68.47,
+      "confidence": 1.0,
+      "punctuated_word": "inside"
+    },
+    {
+      "word": "that",
+      "start": 68.47,
+      "end": 68.630005,
+      "confidence": 1.0,
+      "punctuated_word": "that"
+    },
+    {
+      "word": "air",
+      "start": 68.630005,
+      "end": 68.87,
+      "confidence": 1.0,
+      "punctuated_word": "air"
+    },
+    {
+      "word": "tube",
+      "start": 68.87,
+      "end": 69.35,
+      "confidence": 0.9980469,
+      "punctuated_word": "tube."
+    },
+    {
+      "word": "tilt",
+      "start": 69.35,
+      "end": 69.67,
+      "confidence": 0.99853516,
+      "punctuated_word": "Tilt"
+    },
+    {
+      "word": "up",
+      "start": 69.67,
+      "end": 70.07,
+      "confidence": 0.99365234,
+      "punctuated_word": "up,"
+    },
+    {
+      "word": "and",
+      "start": 70.07,
+      "end": 70.23,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "it",
+      "start": 70.23,
+      "end": 70.39,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "plugs",
+      "start": 70.39,
+      "end": 70.630005,
+      "confidence": 1.0,
+      "punctuated_word": "plugs"
+    },
+    {
+      "word": "the",
+      "start": 70.630005,
+      "end": 70.79,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "seat",
+      "start": 70.79,
+      "end": 71.03,
+      "confidence": 1.0,
+      "punctuated_word": "seat"
+    },
+    {
+      "word": "like",
+      "start": 71.03,
+      "end": 71.19,
+      "confidence": 1.0,
+      "punctuated_word": "like"
+    },
+    {
+      "word": "a",
+      "start": 71.19,
+      "end": 71.35,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "marble",
+      "start": 71.35,
+      "end": 71.590004,
+      "confidence": 0.99902344,
+      "punctuated_word": "marble"
+    },
+    {
+      "word": "in",
+      "start": 71.590004,
+      "end": 71.75,
+      "confidence": 1.0,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "a",
+      "start": 71.75,
+      "end": 71.91,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "straw",
+      "start": 71.91,
+      "end": 72.15,
+      "confidence": 1.0,
+      "punctuated_word": "straw."
+    },
+    {
+      "word": "that's",
+      "start": 72.515,
+      "end": 72.915,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 72.915,
+      "end": 73.075,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "attitude",
+      "start": 73.075,
+      "end": 73.555,
+      "confidence": 0.9951172,
+      "punctuated_word": "attitude"
+    },
+    {
+      "word": "shutoff",
+      "start": 73.555,
+      "end": 74.274994,
+      "confidence": 0.92252606,
+      "punctuated_word": "shutoff."
+    },
+    {
+      "word": "now",
+      "start": 74.835,
+      "end": 75.075,
+      "confidence": 1.0,
+      "punctuated_word": "Now"
+    },
+    {
+      "word": "toxic",
+      "start": 75.075,
+      "end": 75.634995,
+      "confidence": 0.99902344,
+      "punctuated_word": "toxic"
+    },
+    {
+      "word": "fumes",
+      "start": 75.634995,
+      "end": 75.954994,
+      "confidence": 0.9980469,
+      "punctuated_word": "fumes"
+    },
+    {
+      "word": "still",
+      "start": 75.954994,
+      "end": 76.195,
+      "confidence": 1.0,
+      "punctuated_word": "still"
+    },
+    {
+      "word": "blast",
+      "start": 76.195,
+      "end": 76.515,
+      "confidence": 0.99902344,
+      "punctuated_word": "blast"
+    },
+    {
+      "word": "straight",
+      "start": 76.515,
+      "end": 76.835,
+      "confidence": 0.9980469,
+      "punctuated_word": "straight"
+    },
+    {
+      "word": "into",
+      "start": 76.835,
+      "end": 77.075,
+      "confidence": 1.0,
+      "punctuated_word": "into"
+    },
+    {
+      "word": "your",
+      "start": 77.075,
+      "end": 77.235,
+      "confidence": 1.0,
+      "punctuated_word": "your"
+    },
+    {
+      "word": "face",
+      "start": 77.235,
+      "end": 77.715,
+      "confidence": 0.9387207,
+      "punctuated_word": "face."
+    },
+    {
+      "word": "so",
+      "start": 77.715,
+      "end": 77.875,
+      "confidence": 1.0,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "you",
+      "start": 77.875,
+      "end": 78.034996,
+      "confidence": 1.0,
+      "punctuated_word": "you"
+    },
+    {
+      "word": "add",
+      "start": 78.034996,
+      "end": 78.195,
+      "confidence": 1.0,
+      "punctuated_word": "add"
+    },
+    {
+      "word": "a",
+      "start": 78.195,
+      "end": 78.274994,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "rubber",
+      "start": 78.274994,
+      "end": 78.515,
+      "confidence": 1.0,
+      "punctuated_word": "rubber"
+    },
+    {
+      "word": "boot",
+      "start": 78.515,
+      "end": 78.755,
+      "confidence": 1.0,
+      "punctuated_word": "boot"
+    },
+    {
+      "word": "and",
+      "start": 78.755,
+      "end": 78.915,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "a",
+      "start": 78.915,
+      "end": 79.075,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "hose",
+      "start": 79.075,
+      "end": 79.395,
+      "confidence": 1.0,
+      "punctuated_word": "hose"
+    },
+    {
+      "word": "inside",
+      "start": 79.395,
+      "end": 79.795,
+      "confidence": 1.0,
+      "punctuated_word": "inside"
+    },
+    {
+      "word": "a",
+      "start": 79.795,
+      "end": 79.954994,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "hose",
+      "start": 79.954994,
+      "end": 80.515,
+      "confidence": 0.99902344,
+      "punctuated_word": "hose,"
+    },
+    {
+      "word": "sending",
+      "start": 80.595,
+      "end": 80.91499,
+      "confidence": 1.0,
+      "punctuated_word": "sending"
+    },
+    {
+      "word": "fuel",
+      "start": 80.91499,
+      "end": 81.235,
+      "confidence": 1.0,
+      "punctuated_word": "fuel"
+    },
+    {
+      "word": "in",
+      "start": 81.235,
+      "end": 81.555,
+      "confidence": 1.0,
+      "punctuated_word": "in"
+    },
+    {
+      "word": "while",
+      "start": 81.555,
+      "end": 81.875,
+      "confidence": 0.99902344,
+      "punctuated_word": "while"
+    },
+    {
+      "word": "pulling",
+      "start": 81.875,
+      "end": 82.195,
+      "confidence": 1.0,
+      "punctuated_word": "pulling"
+    },
+    {
+      "word": "fumes",
+      "start": 82.195,
+      "end": 82.595,
+      "confidence": 1.0,
+      "punctuated_word": "fumes"
+    },
+    {
+      "word": "underground",
+      "start": 82.595,
+      "end": 83.314995,
+      "confidence": 0.9995117,
+      "punctuated_word": "underground."
+    },
+    {
+      "word": "that's",
+      "start": 83.475,
+      "end": 83.715,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "vapor",
+      "start": 83.715,
+      "end": 84.115,
+      "confidence": 0.99902344,
+      "punctuated_word": "vapor"
+    },
+    {
+      "word": "recovery",
+      "start": 84.115,
+      "end": 84.835,
+      "confidence": 0.9597168,
+      "punctuated_word": "recovery,"
+    },
+    {
+      "word": "though",
+      "start": 84.835,
+      "end": 84.994995,
+      "confidence": 1.0,
+      "punctuated_word": "though"
+    },
+    {
+      "word": "newer",
+      "start": 84.994995,
+      "end": 85.475,
+      "confidence": 0.99902344,
+      "punctuated_word": "newer"
+    },
+    {
+      "word": "cars",
+      "start": 85.475,
+      "end": 85.715,
+      "confidence": 1.0,
+      "punctuated_word": "cars"
+    },
+    {
+      "word": "trap",
+      "start": 85.715,
+      "end": 85.954994,
+      "confidence": 0.9980469,
+      "punctuated_word": "trap"
+    },
+    {
+      "word": "most",
+      "start": 85.954994,
+      "end": 86.195,
+      "confidence": 1.0,
+      "punctuated_word": "most"
+    },
+    {
+      "word": "fumes",
+      "start": 86.195,
+      "end": 86.515,
+      "confidence": 1.0,
+      "punctuated_word": "fumes"
+    },
+    {
+      "word": "on",
+      "start": 86.515,
+      "end": 86.674995,
+      "confidence": 0.9394531,
+      "punctuated_word": "on"
+    },
+    {
+      "word": "board",
+      "start": 86.674995,
+      "end": 86.835,
+      "confidence": 0.9980469,
+      "punctuated_word": "board."
+    },
+    {
+      "word": "the",
+      "start": 87.5,
+      "end": 87.82,
+      "confidence": 1.0,
+      "punctuated_word": "The"
+    },
+    {
+      "word": "catch",
+      "start": 87.82,
+      "end": 88.38,
+      "confidence": 0.7546387,
+      "punctuated_word": "catch?"
+    },
+    {
+      "word": "flowing",
+      "start": 88.46,
+      "end": 88.86,
+      "confidence": 0.939209,
+      "punctuated_word": "Flowing"
+    },
+    {
+      "word": "fuel",
+      "start": 88.86,
+      "end": 89.18,
+      "confidence": 1.0,
+      "punctuated_word": "fuel"
+    },
+    {
+      "word": "charges",
+      "start": 89.18,
+      "end": 89.66,
+      "confidence": 1.0,
+      "punctuated_word": "charges"
+    },
+    {
+      "word": "the",
+      "start": 89.66,
+      "end": 89.74,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "metal",
+      "start": 89.74,
+      "end": 89.98,
+      "confidence": 1.0,
+      "punctuated_word": "metal"
+    },
+    {
+      "word": "spout",
+      "start": 89.98,
+      "end": 90.3,
+      "confidence": 1.0,
+      "punctuated_word": "spout"
+    },
+    {
+      "word": "with",
+      "start": 90.3,
+      "end": 90.54,
+      "confidence": 1.0,
+      "punctuated_word": "with"
+    },
+    {
+      "word": "static",
+      "start": 90.54,
+      "end": 91.1,
+      "confidence": 0.9970703,
+      "punctuated_word": "static,"
+    },
+    {
+      "word": "and",
+      "start": 91.1,
+      "end": 91.26,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "one",
+      "start": 91.26,
+      "end": 91.5,
+      "confidence": 1.0,
+      "punctuated_word": "one"
+    },
+    {
+      "word": "spark",
+      "start": 91.5,
+      "end": 91.82,
+      "confidence": 1.0,
+      "punctuated_word": "spark"
+    },
+    {
+      "word": "ignites",
+      "start": 91.82,
+      "end": 92.3,
+      "confidence": 1.0,
+      "punctuated_word": "ignites"
+    },
+    {
+      "word": "those",
+      "start": 92.3,
+      "end": 92.54,
+      "confidence": 1.0,
+      "punctuated_word": "those"
+    },
+    {
+      "word": "fumes",
+      "start": 92.54,
+      "end": 93.18,
+      "confidence": 0.9951172,
+      "punctuated_word": "fumes."
+    },
+    {
+      "word": "so",
+      "start": 93.18,
+      "end": 93.42,
+      "confidence": 1.0,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "a",
+      "start": 93.42,
+      "end": 93.66,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "wire",
+      "start": 93.66,
+      "end": 93.9,
+      "confidence": 1.0,
+      "punctuated_word": "wire"
+    },
+    {
+      "word": "or",
+      "start": 93.9,
+      "end": 94.14,
+      "confidence": 1.0,
+      "punctuated_word": "or"
+    },
+    {
+      "word": "conductive",
+      "start": 94.14,
+      "end": 94.54,
+      "confidence": 1.0,
+      "punctuated_word": "conductive"
+    },
+    {
+      "word": "rubber",
+      "start": 94.54,
+      "end": 94.86,
+      "confidence": 1.0,
+      "punctuated_word": "rubber"
+    },
+    {
+      "word": "bonds",
+      "start": 94.86,
+      "end": 95.26,
+      "confidence": 0.99902344,
+      "punctuated_word": "bonds"
+    },
+    {
+      "word": "the",
+      "start": 95.26,
+      "end": 95.42,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "nozzle",
+      "start": 95.42,
+      "end": 95.74,
+      "confidence": 0.9995117,
+      "punctuated_word": "nozzle"
+    },
+    {
+      "word": "straight",
+      "start": 95.74,
+      "end": 96.06,
+      "confidence": 1.0,
+      "punctuated_word": "straight"
+    },
+    {
+      "word": "to",
+      "start": 96.06,
+      "end": 96.14,
+      "confidence": 1.0,
+      "punctuated_word": "to"
+    },
+    {
+      "word": "the",
+      "start": 96.14,
+      "end": 96.3,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "grounded",
+      "start": 96.3,
+      "end": 96.54,
+      "confidence": 0.9951172,
+      "punctuated_word": "grounded"
+    },
+    {
+      "word": "pump",
+      "start": 96.54,
+      "end": 97.1,
+      "confidence": 0.98535156,
+      "punctuated_word": "pump,"
+    },
+    {
+      "word": "draining",
+      "start": 97.1,
+      "end": 97.42,
+      "confidence": 1.0,
+      "punctuated_word": "draining"
+    },
+    {
+      "word": "charge",
+      "start": 97.42,
+      "end": 97.74,
+      "confidence": 1.0,
+      "punctuated_word": "charge"
+    },
+    {
+      "word": "away",
+      "start": 97.74,
+      "end": 98.3,
+      "confidence": 1.0,
+      "punctuated_word": "away."
+    },
+    {
+      "word": "that's",
+      "start": 98.54,
+      "end": 98.86,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "static",
+      "start": 98.86,
+      "end": 99.26,
+      "confidence": 1.0,
+      "punctuated_word": "static"
+    },
+    {
+      "word": "bonding",
+      "start": 99.26,
+      "end": 99.58,
+      "confidence": 1.0,
+      "punctuated_word": "bonding."
+    },
+    {
+      "word": "still",
+      "start": 100.625,
+      "end": 101.104996,
+      "confidence": 0.9995117,
+      "punctuated_word": "Still,"
+    },
+    {
+      "word": "a",
+      "start": 101.104996,
+      "end": 101.185,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "distracted",
+      "start": 101.185,
+      "end": 101.585,
+      "confidence": 1.0,
+      "punctuated_word": "distracted"
+    },
+    {
+      "word": "driver",
+      "start": 101.585,
+      "end": 101.985,
+      "confidence": 1.0,
+      "punctuated_word": "driver"
+    },
+    {
+      "word": "floors",
+      "start": 101.985,
+      "end": 102.384995,
+      "confidence": 1.0,
+      "punctuated_word": "floors"
+    },
+    {
+      "word": "it",
+      "start": 102.384995,
+      "end": 102.545,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "with",
+      "start": 102.545,
+      "end": 102.704994,
+      "confidence": 1.0,
+      "punctuated_word": "with"
+    },
+    {
+      "word": "the",
+      "start": 102.704994,
+      "end": 102.784996,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "hose",
+      "start": 102.784996,
+      "end": 103.024994,
+      "confidence": 0.99121094,
+      "punctuated_word": "hose"
+    },
+    {
+      "word": "plugged",
+      "start": 103.024994,
+      "end": 103.34499,
+      "confidence": 1.0,
+      "punctuated_word": "plugged"
+    },
+    {
+      "word": "in",
+      "start": 103.34499,
+      "end": 103.744995,
+      "confidence": 1.0,
+      "punctuated_word": "in."
+    },
+    {
+      "word": "to",
+      "start": 103.744995,
+      "end": 103.905,
+      "confidence": 1.0,
+      "punctuated_word": "To"
+    },
+    {
+      "word": "stop",
+      "start": 103.905,
+      "end": 104.145,
+      "confidence": 1.0,
+      "punctuated_word": "stop"
+    },
+    {
+      "word": "a",
+      "start": 104.145,
+      "end": 104.305,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "torn",
+      "start": 104.305,
+      "end": 104.545,
+      "confidence": 1.0,
+      "punctuated_word": "torn"
+    },
+    {
+      "word": "out",
+      "start": 104.545,
+      "end": 104.704994,
+      "confidence": 0.99902344,
+      "punctuated_word": "out"
+    },
+    {
+      "word": "pump",
+      "start": 104.704994,
+      "end": 105.104996,
+      "confidence": 1.0,
+      "punctuated_word": "pump,"
+    },
+    {
+      "word": "a",
+      "start": 105.104996,
+      "end": 105.265,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "snap",
+      "start": 105.265,
+      "end": 105.505,
+      "confidence": 0.9941406,
+      "punctuated_word": "snap"
+    },
+    {
+      "word": "apart",
+      "start": 105.505,
+      "end": 105.825,
+      "confidence": 0.9980469,
+      "punctuated_word": "apart"
+    },
+    {
+      "word": "coupling",
+      "start": 105.825,
+      "end": 106.145,
+      "confidence": 1.0,
+      "punctuated_word": "coupling"
+    },
+    {
+      "word": "breaks",
+      "start": 106.145,
+      "end": 106.465,
+      "confidence": 0.9951172,
+      "punctuated_word": "breaks"
+    },
+    {
+      "word": "free",
+      "start": 106.465,
+      "end": 106.784996,
+      "confidence": 1.0,
+      "punctuated_word": "free"
+    },
+    {
+      "word": "around",
+      "start": 106.784996,
+      "end": 107.104996,
+      "confidence": 0.99902344,
+      "punctuated_word": "around"
+    },
+    {
+      "word": "300",
+      "start": 107.104996,
+      "end": 107.585,
+      "confidence": 1.0,
+      "punctuated_word": "300"
+    },
+    {
+      "word": "pounds",
+      "start": 107.585,
+      "end": 108.225,
+      "confidence": 0.9995117,
+      "punctuated_word": "pounds,"
+    },
+    {
+      "word": "slamming",
+      "start": 108.225,
+      "end": 108.625,
+      "confidence": 0.9996745,
+      "punctuated_word": "slamming"
+    },
+    {
+      "word": "both",
+      "start": 108.625,
+      "end": 108.865,
+      "confidence": 1.0,
+      "punctuated_word": "both"
+    },
+    {
+      "word": "ends",
+      "start": 108.865,
+      "end": 109.104996,
+      "confidence": 1.0,
+      "punctuated_word": "ends"
+    },
+    {
+      "word": "shut",
+      "start": 109.104996,
+      "end": 109.34499,
+      "confidence": 0.9980469,
+      "punctuated_word": "shut"
+    },
+    {
+      "word": "like",
+      "start": 109.34499,
+      "end": 109.585,
+      "confidence": 0.99902344,
+      "punctuated_word": "like"
+    },
+    {
+      "word": "a",
+      "start": 109.585,
+      "end": 109.744995,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "giant",
+      "start": 109.744995,
+      "end": 110.064995,
+      "confidence": 1.0,
+      "punctuated_word": "giant"
+    },
+    {
+      "word": "magnetic",
+      "start": 110.064995,
+      "end": 110.465,
+      "confidence": 1.0,
+      "punctuated_word": "magnetic"
+    },
+    {
+      "word": "charger",
+      "start": 110.465,
+      "end": 111.104996,
+      "confidence": 1.0,
+      "punctuated_word": "charger."
+    },
+    {
+      "word": "that's",
+      "start": 111.34499,
+      "end": 111.585,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 111.585,
+      "end": 111.744995,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "dry",
+      "start": 111.744995,
+      "end": 111.985,
+      "confidence": 0.99902344,
+      "punctuated_word": "dry"
+    },
+    {
+      "word": "breakaway",
+      "start": 111.985,
+      "end": 112.465,
+      "confidence": 0.9970703,
+      "punctuated_word": "breakaway"
+    },
+    {
+      "word": "coupling",
+      "start": 112.465,
+      "end": 112.865,
+      "confidence": 1.0,
+      "punctuated_word": "coupling."
+    },
+    {
+      "word": "and",
+      "start": 113.33,
+      "end": 113.65,
+      "confidence": 1.0,
+      "punctuated_word": "And"
+    },
+    {
+      "word": "with",
+      "start": 113.65,
+      "end": 113.810005,
+      "confidence": 1.0,
+      "punctuated_word": "with"
+    },
+    {
+      "word": "that",
+      "start": 113.810005,
+      "end": 114.29,
+      "confidence": 0.9995117,
+      "punctuated_word": "that,"
+    },
+    {
+      "word": "it",
+      "start": 114.37,
+      "end": 114.53,
+      "confidence": 1.0,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "seems",
+      "start": 114.53,
+      "end": 114.85,
+      "confidence": 1.0,
+      "punctuated_word": "seems"
+    },
+    {
+      "word": "unstoppable",
+      "start": 114.85,
+      "end": 115.810005,
+      "confidence": 0.99975586,
+      "punctuated_word": "unstoppable"
+    },
+    {
+      "word": "until",
+      "start": 116.130005,
+      "end": 116.61,
+      "confidence": 0.9707031,
+      "punctuated_word": "until"
+    },
+    {
+      "word": "someone",
+      "start": 116.61,
+      "end": 116.85,
+      "confidence": 1.0,
+      "punctuated_word": "someone"
+    },
+    {
+      "word": "latches",
+      "start": 116.85,
+      "end": 117.25,
+      "confidence": 0.9995117,
+      "punctuated_word": "latches"
+    },
+    {
+      "word": "a",
+      "start": 117.25,
+      "end": 117.41,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "dead",
+      "start": 117.41,
+      "end": 117.65,
+      "confidence": 1.0,
+      "punctuated_word": "dead"
+    },
+    {
+      "word": "pump",
+      "start": 117.65,
+      "end": 117.89,
+      "confidence": 1.0,
+      "punctuated_word": "pump"
+    },
+    {
+      "word": "before",
+      "start": 117.89,
+      "end": 118.21,
+      "confidence": 1.0,
+      "punctuated_word": "before"
+    },
+    {
+      "word": "paying",
+      "start": 118.21,
+      "end": 118.85,
+      "confidence": 0.9645996,
+      "punctuated_word": "paying."
+    },
+    {
+      "word": "hit",
+      "start": 118.93,
+      "end": 119.17,
+      "confidence": 1.0,
+      "punctuated_word": "Hit"
+    },
+    {
+      "word": "start",
+      "start": 119.17,
+      "end": 119.810005,
+      "confidence": 0.95874023,
+      "punctuated_word": "start,"
+    },
+    {
+      "word": "and",
+      "start": 119.810005,
+      "end": 119.97,
+      "confidence": 1.0,
+      "punctuated_word": "and"
+    },
+    {
+      "word": "gas",
+      "start": 119.97,
+      "end": 120.37,
+      "confidence": 1.0,
+      "punctuated_word": "gas"
+    },
+    {
+      "word": "blasts",
+      "start": 120.37,
+      "end": 120.85,
+      "confidence": 1.0,
+      "punctuated_word": "blasts"
+    },
+    {
+      "word": "unattended",
+      "start": 120.85,
+      "end": 121.41,
+      "confidence": 0.99934894,
+      "punctuated_word": "unattended"
+    },
+    {
+      "word": "out",
+      "start": 121.41,
+      "end": 121.57,
+      "confidence": 1.0,
+      "punctuated_word": "out"
+    },
+    {
+      "word": "of",
+      "start": 121.57,
+      "end": 121.73,
+      "confidence": 1.0,
+      "punctuated_word": "of"
+    },
+    {
+      "word": "the",
+      "start": 121.73,
+      "end": 121.810005,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "nozzle",
+      "start": 121.810005,
+      "end": 122.450005,
+      "confidence": 0.99902344,
+      "punctuated_word": "nozzle."
+    },
+    {
+      "word": "so",
+      "start": 122.61,
+      "end": 122.770004,
+      "confidence": 1.0,
+      "punctuated_word": "So"
+    },
+    {
+      "word": "a",
+      "start": 122.770004,
+      "end": 123.090004,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "pressure",
+      "start": 123.090004,
+      "end": 123.33,
+      "confidence": 1.0,
+      "punctuated_word": "pressure"
+    },
+    {
+      "word": "fed",
+      "start": 123.33,
+      "end": 123.65,
+      "confidence": 0.9951172,
+      "punctuated_word": "fed"
+    },
+    {
+      "word": "diaphragm",
+      "start": 123.65,
+      "end": 124.21,
+      "confidence": 1.0,
+      "punctuated_word": "diaphragm"
+    },
+    {
+      "word": "blocks",
+      "start": 124.21,
+      "end": 124.53,
+      "confidence": 1.0,
+      "punctuated_word": "blocks"
+    },
+    {
+      "word": "the",
+      "start": 124.53,
+      "end": 124.770004,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "valve",
+      "start": 124.770004,
+      "end": 125.090004,
+      "confidence": 1.0,
+      "punctuated_word": "valve"
+    },
+    {
+      "word": "unless",
+      "start": 125.090004,
+      "end": 125.57,
+      "confidence": 0.9980469,
+      "punctuated_word": "unless"
+    },
+    {
+      "word": "live",
+      "start": 125.57,
+      "end": 126.05,
+      "confidence": 1.0,
+      "punctuated_word": "live"
+    },
+    {
+      "word": "pump",
+      "start": 126.05,
+      "end": 126.37,
+      "confidence": 1.0,
+      "punctuated_word": "pump"
+    },
+    {
+      "word": "pressure",
+      "start": 126.37,
+      "end": 126.770004,
+      "confidence": 1.0,
+      "punctuated_word": "pressure"
+    },
+    {
+      "word": "pushes",
+      "start": 126.770004,
+      "end": 127.090004,
+      "confidence": 1.0,
+      "punctuated_word": "pushes"
+    },
+    {
+      "word": "in",
+      "start": 127.090004,
+      "end": 127.41,
+      "confidence": 0.9995117,
+      "punctuated_word": "in,"
+    },
+    {
+      "word": "snapping",
+      "start": 127.814995,
+      "end": 128.215,
+      "confidence": 0.9995117,
+      "punctuated_word": "snapping"
+    },
+    {
+      "word": "shut",
+      "start": 128.215,
+      "end": 128.455,
+      "confidence": 0.99902344,
+      "punctuated_word": "shut"
+    },
+    {
+      "word": "if",
+      "start": 128.455,
+      "end": 128.69499,
+      "confidence": 1.0,
+      "punctuated_word": "if"
+    },
+    {
+      "word": "power",
+      "start": 128.69499,
+      "end": 129.015,
+      "confidence": 1.0,
+      "punctuated_word": "power"
+    },
+    {
+      "word": "dies",
+      "start": 129.015,
+      "end": 129.575,
+      "confidence": 0.8156738,
+      "punctuated_word": "dies,"
+    },
+    {
+      "word": "required",
+      "start": 129.655,
+      "end": 129.895,
+      "confidence": 0.9980469,
+      "punctuated_word": "required"
+    },
+    {
+      "word": "for",
+      "start": 129.895,
+      "end": 130.055,
+      "confidence": 1.0,
+      "punctuated_word": "for"
+    },
+    {
+      "word": "us",
+      "start": 130.055,
+      "end": 130.375,
+      "confidence": 1.0,
+      "punctuated_word": "US"
+    },
+    {
+      "word": "latch",
+      "start": 130.375,
+      "end": 130.61499,
+      "confidence": 1.0,
+      "punctuated_word": "latch"
+    },
+    {
+      "word": "clips",
+      "start": 130.61499,
+      "end": 131.175,
+      "confidence": 0.99902344,
+      "punctuated_word": "clips."
+    },
+    {
+      "word": "that's",
+      "start": 131.175,
+      "end": 131.415,
+      "confidence": 1.0,
+      "punctuated_word": "That's"
+    },
+    {
+      "word": "the",
+      "start": 131.415,
+      "end": 131.575,
+      "confidence": 1.0,
+      "punctuated_word": "the"
+    },
+    {
+      "word": "no",
+      "start": 131.575,
+      "end": 131.815,
+      "confidence": 1.0,
+      "punctuated_word": "no"
+    },
+    {
+      "word": "pressure",
+      "start": 131.815,
+      "end": 132.215,
+      "confidence": 1.0,
+      "punctuated_word": "pressure"
+    },
+    {
+      "word": "interlock",
+      "start": 132.215,
+      "end": 133.015,
+      "confidence": 0.9941406,
+      "punctuated_word": "interlock."
+    },
+    {
+      "word": "if",
+      "start": 133.415,
+      "end": 133.575,
+      "confidence": 1.0,
+      "punctuated_word": "If"
+    },
+    {
+      "word": "a",
+      "start": 133.575,
+      "end": 133.735,
+      "confidence": 1.0,
+      "punctuated_word": "a"
+    },
+    {
+      "word": "pump",
+      "start": 133.735,
+      "end": 133.97499,
+      "confidence": 1.0,
+      "punctuated_word": "pump"
+    },
+    {
+      "word": "keeps",
+      "start": 133.97499,
+      "end": 134.215,
+      "confidence": 1.0,
+      "punctuated_word": "keeps"
+    },
+    {
+      "word": "clicking",
+      "start": 134.215,
+      "end": 134.455,
+      "confidence": 0.9980469,
+      "punctuated_word": "clicking"
+    },
+    {
+      "word": "off",
+      "start": 134.455,
+      "end": 134.61499,
+      "confidence": 1.0,
+      "punctuated_word": "off"
+    },
+    {
+      "word": "early",
+      "start": 134.61499,
+      "end": 134.935,
+      "confidence": 1.0,
+      "punctuated_word": "early"
+    },
+    {
+      "word": "on",
+      "start": 134.935,
+      "end": 135.095,
+      "confidence": 1.0,
+      "punctuated_word": "on"
+    },
+    {
+      "word": "an",
+      "start": 135.095,
+      "end": 135.25499,
+      "confidence": 1.0,
+      "punctuated_word": "an"
+    },
+    {
+      "word": "empty",
+      "start": 135.25499,
+      "end": 135.495,
+      "confidence": 1.0,
+      "punctuated_word": "empty"
+    },
+    {
+      "word": "tank",
+      "start": 135.495,
+      "end": 135.97499,
+      "confidence": 1.0,
+      "punctuated_word": "tank,"
+    },
+    {
+      "word": "don't",
+      "start": 135.97499,
+      "end": 136.215,
+      "confidence": 1.0,
+      "punctuated_word": "don't"
+    },
+    {
+      "word": "shove",
+      "start": 136.215,
+      "end": 136.455,
+      "confidence": 0.98657227,
+      "punctuated_word": "shove"
+    },
+    {
+      "word": "it",
+      "start": 136.455,
+      "end": 136.61499,
+      "confidence": 0.9770508,
+      "punctuated_word": "it"
+    },
+    {
+      "word": "deeper",
+      "start": 136.61499,
+      "end": 137.175,
+      "confidence": 0.9309082,
+      "punctuated_word": "deeper."
+    },
+    {
+      "word": "pull",
+      "start": 137.175,
+      "end": 137.415,
+      "confidence": 0.9970703,
+      "punctuated_word": "Pull"
+    },
+    {
+      "word": "back",
+      "start": 137.415,
+      "end": 137.735,
+      "confidence": 1.0,
+      "punctuated_word": "back"
+    },
+    {
+      "word": "half",
+      "start": 137.735,
+      "end": 137.97499,
+      "confidence": 1.0,
+      "punctuated_word": "half"
+    },
+    {
+      "word": "an",
+      "start": 137.97499,
+      "end": 138.135,
+      "confidence": 1.0,
+      "punctuated_word": "an"
+    },
+    {
+      "word": "inch",
+      "start": 138.135,
+      "end": 138.295,
+      "confidence": 1.0,
+      "punctuated_word": "inch"
+    },
+    {
+      "word": "so",
+      "start": 138.295,
+      "end": 138.61499,
+      "confidence": 0.9770508,
+      "punctuated_word": "so"
+    },
+    {
+      "word": "splashes",
+      "start": 138.61499,
+      "end": 139.175,
+      "confidence": 0.99902344,
+      "punctuated_word": "splashes"
+    },
+    {
+      "word": "stop",
+      "start": 139.175,
+      "end": 139.495,
+      "confidence": 1.0,
+      "punctuated_word": "stop"
+    },
+    {
+      "word": "plugging",
+      "start": 139.495,
+      "end": 139.815,
+      "confidence": 1.0,
+      "punctuated_word": "plugging"
+    },
+    {
+      "word": "that",
+      "start": 139.815,
+      "end": 140.055,
+      "confidence": 1.0,
+      "punctuated_word": "that"
+    },
+    {
+      "word": "air",
+      "start": 140.055,
+      "end": 140.215,
+      "confidence": 1.0,
+      "punctuated_word": "air"
+    },
+    {
+      "word": "hole",
+      "start": 140.215,
+      "end": 140.455,
+      "confidence": 0.7729492,
+      "punctuated_word": "hole."
+    }
+  ],
+  "metadata": {
+    "model": "deepgram-nova-3",
+    "language": "en",
+    "confidence": 0
+  }
+}

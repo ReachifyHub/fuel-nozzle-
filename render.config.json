@@ -1,0 +1,12 @@
+{
+  "remotion": {
+    "entrypoint": "src/index.ts",
+    "composition_id": "Main",
+    "input_props": {
+      "xrayOverride": null,
+      "explodeAmount": 0,
+      "showCaptions": true,
+      "showFrameGuide": false
+    }
+  }
+}
